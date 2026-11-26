@@ -13,3 +13,7 @@
 
 ## 3. Responsabilidade Social
 O sistema atua como **apoio à decisão**, mantendo o ser humano no controle (revisão e validação final das tarefas extraídas).
+## 4. Licença Social para Operar (Córdova, 2025)
+* **Accountability (Responsabilização):** toda tarefa extraída exibe o trecho original do texto como evidência, permitindo rastrear exatamente o motivo da decisão da IA.
+* **Participação:** o escopo e os casos de teste foram desenhados a partir de problemas reais enfrentados por estudantes e equipes em reuniões acadêmicas.
+* **Remediação:** o sistema atua como apoio e não como decisão final automática — o usuário revisa, filtra e corrige livremente qualquer pendência ou atribuição antes de copiar ou compartilhar a lista de tarefas.

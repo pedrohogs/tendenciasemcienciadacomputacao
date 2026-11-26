@@ -155,3 +155,15 @@ unidade4/
 * Documentação técnica oficial: Lovable, TanStack Start, Zod e Supabase.
 
 **Uso de IA no projeto:** Lovable AI (desenvolvimento da aplicação via *vibecoding*) e Gemini (apoio na estruturação documental e revisão técnica).
+---
+
+## 11. Comparativo de Ferramentas de Chatbot e Justificativa (12/11)
+
+Antes de consolidar o **SEM DONO** como aplicação web orientada a análise de atas, avaliamos ferramentas tradicionais de chatbot para o mesmo caso de uso:
+
+| Ferramenta | Paradigma | Pontos Fortes | Limitações para o SEM DONO | Decisão |
+| :--- | :--- | :--- | :--- | :--- |
+| **Dialogflow CX** | Low Code / NLU | Fluxos visuais maduros e integração com telefonia. | Complexidade extra para extração estruturada em JSON e exigência de faturamento para recursos avançados. | Não adotada |
+| **Botpress** | Low Code + LLM | Conector visual de base de conhecimento e agentes prontos. | Limites de uso no plano gratuito e dependência de nuvem proprietária (*lock-in*). | Não adotada |
+| **Typebot** | No Code | Interface conversacional rápida para formulários. | Focado em árvores de decisão; não entrega painel SaaS com indicadores, filtros e validação Zod no backend. | Não adotada |
+| **Lovable (Web + IA)** | Vibecoding | Prototipação ágil, controle total da interface (indicadores, filtros e evidência textual) e chamada isolada à IA no servidor. | Requer finalização manual de integrações externas mais avançadas (ex.: aba Google Meet). | **Adotada** |
