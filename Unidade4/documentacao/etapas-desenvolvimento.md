@@ -40,3 +40,20 @@ Consolidação das 5 etapas do desenvolvimento do protótipo **SEM DONO**, confo
 * **Entregáveis:** Aplicação web publicada, documentação de arquitetura em 4 camadas, gestão de memória, análise ética/LGPD, prompts e casos de teste organizados na pasta `unidade4/`.
 * **Limitações atuais:** Aba Google Meet ainda em *"Em breve"* na interface (backend implementado, pendente de conexão visual), limite de 8.000 caracteres por análise e dependência da precisão do modelo em textos muito ambíguos.
 * **Próximos passos:** Conectar a aba Google Meet ao backend do Drive, dividir transcrições longas em blocos, registrar a execução completa dos 10 casos de teste e avaliar notificações de acompanhamento.
+---
+
+## Alinhamento com o Fluxo de Trabalho SERPRO (Serprobots)
+
+| Etapa SERPRO | Correspondência no SEM DONO |
+| :--- | :--- |
+| **1. Entender a Necessidade** | Problema de tarefas sem dono/prazo, público-alvo e meta de >= 80%. |
+| **2. Montar Estrutura** | Definição da equipe, escolha do Lovable e arquitetura em 4 camadas. |
+| **3. Id. Visual e Persona** | Painel SaaS moderno e persona técnica/neutra da IA extratora. |
+| **4. Coletar Acervo** | Atas demonstrativas e bateria de 10 textos de teste (`testes/casos-de-teste.md`). |
+| **5. Modelar o Assistente** | Regras de extração, schema JSON (Zod), retorno `null` e evidência textual. |
+| **6. UX Writing** | Tarefas com verbo no infinitivo, rótulos claros de pendência e mensagens de erro. |
+| **7. Implementar** | Frontend React/TypeScript + backend Lovable AI Gateway + autenticação Google. |
+| **8. Testar** | Teste funcional demonstrativo, validações de entrada/taxa e testes unitários. |
+| **9. Homologar** | Verificação de privacidade/segurança e critérios de sucesso acadêmicos. |
+| **10. Implantar** | Aplicação publicada em `https://pixel-perfect-replay-90461.lovable.app`. |
+| **11. Realizar Curadoria** | Registro de limitações, `CHANGELOG.md` e roadmap de evolução contínua. |
